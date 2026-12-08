@@ -27,8 +27,8 @@ ELF		:= $(NAME)
 STRIP		:= -s
 BINMODE		:= 755
 
-CC		:= gcc
-CXX		:= g++
+CC		?= gcc
+CXX		?= g++
 CP		:= cp
 MKDIR		:= mkdir
 RM		:= rm -rf
